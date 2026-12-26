@@ -625,7 +625,10 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DockingUI
   ship: {fileID: 0}
-  dockButton: {fileID: 8818076247048084372}
+  dockButton: {fileID: 5526972457494508348}
+  sailingControls:
+  - {fileID: 1999360933242084802}
+  - {fileID: 1935655660008119699}
 --- !u!1 &4845227276118133319
 GameObject:
   m_ObjectHideFlags: 0
