@@ -708,10 +708,26 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 701540304642278912, guid: 412da56ecaada2749aedb9e91a25491f, type: 3}
+      propertyPath: m_AdditionalShaderChannelsFlag
+      value: 25
+      objectReference: {fileID: 0}
+    - target: {fileID: 1391078518283873421, guid: 412da56ecaada2749aedb9e91a25491f, type: 3}
+      propertyPath: m_fontColor32.rgba
+      value: 4289780202
+      objectReference: {fileID: 0}
+    - target: {fileID: 1391078518283873421, guid: 412da56ecaada2749aedb9e91a25491f, type: 3}
+      propertyPath: m_TextStyleHashCode
+      value: -1183493901
+      objectReference: {fileID: 0}
     - target: {fileID: 4650326807610829445, guid: 412da56ecaada2749aedb9e91a25491f, type: 3}
       propertyPath: m_Name
       value: ShipControls
       objectReference: {fileID: 0}
+    - target: {fileID: 4671998741228846553, guid: 412da56ecaada2749aedb9e91a25491f, type: 3}
+      propertyPath: ship
+      value: 
+      objectReference: {fileID: 4902447916605662557}
     - target: {fileID: 6832491421862397240, guid: 412da56ecaada2749aedb9e91a25491f, type: 3}
       propertyPath: m_Pivot.x
       value: 0
@@ -792,6 +808,14 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 7415326420678855120, guid: 412da56ecaada2749aedb9e91a25491f, type: 3}
+      propertyPath: m_AnchorMax.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7415326420678855120, guid: 412da56ecaada2749aedb9e91a25491f, type: 3}
+      propertyPath: m_AnchorMax.y
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 8352719820766395542, guid: 412da56ecaada2749aedb9e91a25491f, type: 3}
       propertyPath: ship
       value: 
@@ -858,6 +882,17 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 3446dd25a6a34c84aa2feaeee2a31dfb, type: 3}
+--- !u!114 &4902447916605662557 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 7899675777333179319, guid: 3446dd25a6a34c84aa2feaeee2a31dfb, type: 3}
+  m_PrefabInstance: {fileID: 4902447916605662556}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 278af8397de557240827c17926fda7f7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ShipDocking
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
