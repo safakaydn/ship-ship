@@ -235,6 +235,7 @@ GameObject:
   - component: {fileID: 3158170186330690741}
   - component: {fileID: 3087004080512886695}
   - component: {fileID: 928251924514267360}
+  - component: {fileID: 1284494868874722090}
   m_Layer: 0
   m_Name: Ship
   m_TagString: Untagged
@@ -278,8 +279,8 @@ Rigidbody:
   m_ExcludeLayers:
     serializedVersion: 2
     m_Bits: 0
-  m_ImplicitCom: 1
-  m_ImplicitTensor: 1
+  m_ImplicitCom: 0
+  m_ImplicitTensor: 0
   m_UseGravity: 0
   m_IsKinematic: 0
   m_Interpolate: 1
@@ -332,6 +333,28 @@ MonoBehaviour:
   height: 0.08
   tilt: 1.5
   duration: 3
+--- !u!64 &1284494868874722090
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2592908218862414035}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 1
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 4300000, guid: c0371f315545fa146af0c338193d7c52, type: 2}
 --- !u!1 &2665666987161491249
 GameObject:
   m_ObjectHideFlags: 0
