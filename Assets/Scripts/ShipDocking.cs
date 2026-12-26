@@ -39,8 +39,9 @@ public class ShipDocking : MonoBehaviour
     // False from the moment the ship starts docking until it leaves again.
     public bool IsSailing { get; private set; } = true;
 
-    // True while the ship rests at the dock.
-    public bool IsDocked { get; private set; }
+    // The dock the ship rests at, or null.
+    public DockPoint DockedAt { get; private set; }
+    public bool IsDocked => DockedAt != null;
 
     void Awake()
     {
@@ -62,7 +63,7 @@ public class ShipDocking : MonoBehaviour
     public void Dock()
     {
         if (DockInReach != null)
-            StartCoroutine(SailIn(DockInReach.transform));
+            StartCoroutine(SailIn(DockInReach));
     }
 
     public void Leave()
@@ -70,7 +71,7 @@ public class ShipDocking : MonoBehaviour
         if (!IsDocked)
             return;
 
-        IsDocked = false;
+        DockedAt = null;
         IsSailing = true;
         justLeft = true;
         leftFrom = transform.position;
@@ -97,8 +98,10 @@ public class ShipDocking : MonoBehaviour
         return nearest;
     }
 
-    IEnumerator SailIn(Transform dock)
+    IEnumerator SailIn(DockPoint dockPoint)
     {
+        Transform dock = dockPoint.transform;
+
         IsSailing = false;
         velocity = body.linearVelocity;
         movement.enabled = false;
@@ -126,7 +129,7 @@ public class ShipDocking : MonoBehaviour
 
         body.MovePosition(dock.position);
         body.MoveRotation(dock.rotation);
-        IsDocked = true;
+        DockedAt = dockPoint;
     }
 
     // Faces the same way as faceLike. Without it, the ship faces where it is going and passes the point without stopping.

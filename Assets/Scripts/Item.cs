@@ -7,6 +7,8 @@ public class Item : ScriptableObject
 {
     [Tooltip("The name players see.")]
     [SerializeField] string displayName;
+    [SerializeField] Sprite icon;
 
     public string DisplayName => displayName;
+    public Sprite Icon => icon;
 }

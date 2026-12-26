@@ -13,3 +13,4 @@ MonoBehaviour:
   m_Name: Iron
   m_EditorClassIdentifier: Assembly-CSharp::Item
   displayName: Iron
+  icon: {fileID: 21300000, guid: b972b381c2665fd4c93b806ebce26bea, type: 3}

@@ -720,6 +720,22 @@ PrefabInstance:
       propertyPath: m_TextStyleHashCode
       value: -1183493901
       objectReference: {fileID: 0}
+    - target: {fileID: 2152150253408463487, guid: 412da56ecaada2749aedb9e91a25491f, type: 3}
+      propertyPath: m_fontColor32.rgba
+      value: 4279640634
+      objectReference: {fileID: 0}
+    - target: {fileID: 2152150253408463487, guid: 412da56ecaada2749aedb9e91a25491f, type: 3}
+      propertyPath: m_TextStyleHashCode
+      value: -1183493901
+      objectReference: {fileID: 0}
+    - target: {fileID: 4313140836789072798, guid: 412da56ecaada2749aedb9e91a25491f, type: 3}
+      propertyPath: m_fontColor32.rgba
+      value: 4279640634
+      objectReference: {fileID: 0}
+    - target: {fileID: 4313140836789072798, guid: 412da56ecaada2749aedb9e91a25491f, type: 3}
+      propertyPath: m_TextStyleHashCode
+      value: -1183493901
+      objectReference: {fileID: 0}
     - target: {fileID: 4329205384549699350, guid: 412da56ecaada2749aedb9e91a25491f, type: 3}
       propertyPath: ship
       value: 
@@ -812,6 +828,14 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 6865582070168693872, guid: 412da56ecaada2749aedb9e91a25491f, type: 3}
+      propertyPath: ship
+      value: 
+      objectReference: {fileID: 4902447916605662557}
+    - target: {fileID: 6865582070168693872, guid: 412da56ecaada2749aedb9e91a25491f, type: 3}
+      propertyPath: cargo
+      value: 
+      objectReference: {fileID: 4902447916605662558}
     - target: {fileID: 7415326420678855120, guid: 412da56ecaada2749aedb9e91a25491f, type: 3}
       propertyPath: m_AnchorMax.x
       value: 0

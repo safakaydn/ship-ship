@@ -25,6 +25,11 @@ public class ShipCargo : MonoBehaviour
         }
     }
 
+    public int AmountOf(Item item)
+    {
+        return amounts.GetValueOrDefault(item);
+    }
+
     void Awake()
     {
         Gold = startGold;

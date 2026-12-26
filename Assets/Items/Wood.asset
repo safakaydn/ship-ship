@@ -13,3 +13,4 @@ MonoBehaviour:
   m_Name: Wood
   m_EditorClassIdentifier: Assembly-CSharp::Item
   displayName: Wood
+  icon: {fileID: 21300000, guid: dc47dd77efff45249b9ca86b0a4b48c3, type: 3}

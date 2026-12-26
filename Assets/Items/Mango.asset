@@ -13,3 +13,4 @@ MonoBehaviour:
   m_Name: Mango
   m_EditorClassIdentifier: Assembly-CSharp::Item
   displayName: Mango
+  icon: {fileID: 21300000, guid: d557de398c704444c9ed44d506766662, type: 3}
