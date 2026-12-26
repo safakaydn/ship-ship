@@ -231,6 +231,10 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 793764373535951044}
+  - component: {fileID: 5919713728454015925}
+  - component: {fileID: 3158170186330690741}
+  - component: {fileID: 3087004080512886695}
+  - component: {fileID: 928251924514267360}
   m_Layer: 0
   m_Name: Ship
   m_TagString: Untagged
@@ -254,6 +258,80 @@ Transform:
   - {fileID: 4630639668231555162}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!54 &5919713728454015925
+Rigidbody:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2592908218862414035}
+  serializedVersion: 5
+  m_Mass: 1
+  m_LinearDamping: 0
+  m_AngularDamping: 0
+  m_CenterOfMass: {x: 0, y: 0, z: 0}
+  m_InertiaTensor: {x: 1, y: 1, z: 1}
+  m_InertiaRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ImplicitCom: 1
+  m_ImplicitTensor: 1
+  m_UseGravity: 0
+  m_IsKinematic: 0
+  m_Interpolate: 1
+  m_Constraints: 84
+  m_CollisionDetection: 0
+--- !u!114 &3158170186330690741
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2592908218862414035}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bd5c4084610d2f841904cedf119dfb09, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ShipMovement
+  maxSpeed: 10
+  reverseSpeed: 3
+  acceleration: 2
+  glideSlowdown: 1.5
+  turnSpeed: 25
+  turnAcceleration: 40
+  fullTurnSpeed: 4
+--- !u!114 &3087004080512886695
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2592908218862414035}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7ce552edb76f5684183540ecf082bd66, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ShipKeyboardInput
+--- !u!114 &928251924514267360
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2592908218862414035}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a30a392fab32e7d4ab10c52a782168fe, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ShipBobbing
+  model: {fileID: 4630639668231555162}
+  height: 0.08
+  tilt: 1.5
+  duration: 3
 --- !u!1 &2665666987161491249
 GameObject:
   m_ObjectHideFlags: 0
