@@ -15,6 +15,16 @@ Update this section at the end of every session.
 - [x] Empty Unity project and Git repo
 - [x] Unity CLI, Pipeline package and Unity plugin for Claude Code
 - [ ] First version (below)
+  - [x] Sea and the first 2 islands
+  - [ ] The other 3 islands
+  - [x] Ship with on-screen wheel and throttle, follow camera, landscape only
+  - [x] Docking and leaving with a button
+  - [ ] Buy and sell screen
+  - [ ] Prices that react
+  - [ ] Test on an Android phone
+
+The finished parts are on `feature/docking`, not merged into `main` yet. So far they are only tested in the
+Unity editor.
 
 ## First version: keep it this small
 
