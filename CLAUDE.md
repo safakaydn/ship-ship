@@ -13,14 +13,14 @@ cheap and sell them where they are expensive.
 Update this section at the end of every session.
 
 - [x] Empty Unity project and Git repo
-- [ ] Unity CLI, Pipeline package and Unity plugin for Claude Code
+- [x] Unity CLI, Pipeline package and Unity plugin for Claude Code
 - [ ] First version (below)
 
 ## First version: keep it this small
 
-2 islands, 3 items, 1 ship:
+5 islands, 3 items, 1 ship:
 
-1. A simple sea with 5 islands and docks
+1. A simple sea with 5 islands and docks. Build and test the first 2 islands first, then add the other 3
 2. Steer the ship with a wheel (left) and a throttle (right), camera behind the ship
 3. Dock with a button when close to a dock
 4. Buy and sell screen: items, prices, gold, cargo space
