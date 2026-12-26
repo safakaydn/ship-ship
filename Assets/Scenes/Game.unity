@@ -720,6 +720,10 @@ PrefabInstance:
       propertyPath: m_TextStyleHashCode
       value: -1183493901
       objectReference: {fileID: 0}
+    - target: {fileID: 4329205384549699350, guid: 412da56ecaada2749aedb9e91a25491f, type: 3}
+      propertyPath: ship
+      value: 
+      objectReference: {fileID: 4902447916605662558}
     - target: {fileID: 4650326807610829445, guid: 412da56ecaada2749aedb9e91a25491f, type: 3}
       propertyPath: m_Name
       value: ShipControls
@@ -893,6 +897,17 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 278af8397de557240827c17926fda7f7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ShipDocking
+--- !u!114 &4902447916605662558 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 6414836575117270663, guid: 3446dd25a6a34c84aa2feaeee2a31dfb, type: 3}
+  m_PrefabInstance: {fileID: 4902447916605662556}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7843942c0f7e9514fb8db7d68e007bf1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ShipCargo
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
