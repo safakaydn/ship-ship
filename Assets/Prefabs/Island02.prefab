@@ -250,6 +250,34 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 573870469815278938, guid: f82f9d5c9cce249438aaa439616da667, type: 3}
+      propertyPath: offers.Array.size
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 573870469815278938, guid: f82f9d5c9cce249438aaa439616da667, type: 3}
+      propertyPath: offers.Array.data[0].item
+      value: 
+      objectReference: {fileID: 11400000, guid: 2f674755b26f1ed4ab3c8c986fdcdecb, type: 2}
+    - target: {fileID: 573870469815278938, guid: f82f9d5c9cce249438aaa439616da667, type: 3}
+      propertyPath: offers.Array.data[1].item
+      value: 
+      objectReference: {fileID: 11400000, guid: 880b8197e7e4a1d4e87f9cad73ebad7e, type: 2}
+    - target: {fileID: 573870469815278938, guid: f82f9d5c9cce249438aaa439616da667, type: 3}
+      propertyPath: offers.Array.data[2].item
+      value: 
+      objectReference: {fileID: 11400000, guid: 240416b5f0269c24992a702a041f0266, type: 2}
+    - target: {fileID: 573870469815278938, guid: f82f9d5c9cce249438aaa439616da667, type: 3}
+      propertyPath: offers.Array.data[0].price
+      value: 9
+      objectReference: {fileID: 0}
+    - target: {fileID: 573870469815278938, guid: f82f9d5c9cce249438aaa439616da667, type: 3}
+      propertyPath: offers.Array.data[1].price
+      value: 4
+      objectReference: {fileID: 0}
+    - target: {fileID: 573870469815278938, guid: f82f9d5c9cce249438aaa439616da667, type: 3}
+      propertyPath: offers.Array.data[2].price
+      value: 22
+      objectReference: {fileID: 0}
     - target: {fileID: 3004729274460232024, guid: f82f9d5c9cce249438aaa439616da667, type: 3}
       propertyPath: m_Name
       value: Island02

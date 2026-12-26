@@ -593,6 +593,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 7809430049670251675}
+  - component: {fileID: 573870469815278938}
   m_Layer: 0
   m_Name: Island
   m_TagString: Untagged
@@ -621,6 +622,19 @@ Transform:
   - {fileID: 7629523586846696743}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &573870469815278938
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3004729274460232024}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 17308b0b3fa14dc42a35217dfe10c9a9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::IslandMarket
+  offers: []
 --- !u!1 &3953418283538735841
 GameObject:
   m_ObjectHideFlags: 0
