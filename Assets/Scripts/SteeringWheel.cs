@@ -52,6 +52,7 @@ public class SteeringWheel : MonoBehaviour, IPointerDownHandler, IDragHandler, I
     void OnDisable()
     {
         held = false;
+        angle = 0;
     }
 
     void Update()

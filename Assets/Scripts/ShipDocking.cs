@@ -10,6 +10,8 @@ public class ShipDocking : MonoBehaviour
     [SerializeField] float dockDistance = 15;
     [Tooltip("The ship must be slower than this, in metres per second.")]
     [SerializeField] float maxDockSpeed = 4;
+    [Tooltip("After leaving, the ship must sail this far before it can dock again, in metres.")]
+    [SerializeField] float redockDistance = 5;
 
     [Header("Sailing into place")]
     [Tooltip("Metres per second.")]
@@ -28,12 +30,17 @@ public class ShipDocking : MonoBehaviour
     ShipMovement movement;
     DockPoint[] docks;
     Vector3 velocity;
+    Vector3 leftFrom;
+    bool justLeft;
 
     // The dock the ship can use right now, or null.
     public DockPoint DockInReach { get; private set; }
 
-    // False from the moment the ship starts docking.
+    // False from the moment the ship starts docking until it leaves again.
     public bool IsSailing { get; private set; } = true;
+
+    // True while the ship rests at the dock.
+    public bool IsDocked { get; private set; }
 
     void Awake()
     {
@@ -44,7 +51,11 @@ public class ShipDocking : MonoBehaviour
 
     void Update()
     {
-        bool canDock = IsSailing && body.linearVelocity.magnitude < maxDockSpeed;
+        // Dock and Leave are in the same place on screen, so a double tap must not dock again.
+        if (justLeft && Vector3.Distance(transform.position, leftFrom) > redockDistance)
+            justLeft = false;
+
+        bool canDock = IsSailing && !justLeft && body.linearVelocity.magnitude < maxDockSpeed;
         DockInReach = canDock ? FindDockInReach() : null;
     }
 
@@ -52,6 +63,20 @@ public class ShipDocking : MonoBehaviour
     {
         if (DockInReach != null)
             StartCoroutine(SailIn(DockInReach.transform));
+    }
+
+    public void Leave()
+    {
+        if (!IsDocked)
+            return;
+
+        IsDocked = false;
+        IsSailing = true;
+        justLeft = true;
+        leftFrom = transform.position;
+
+        body.isKinematic = false;
+        movement.enabled = true;
     }
 
     DockPoint FindDockInReach()
@@ -101,6 +126,7 @@ public class ShipDocking : MonoBehaviour
 
         body.MovePosition(dock.position);
         body.MoveRotation(dock.rotation);
+        IsDocked = true;
     }
 
     // Faces the same way as faceLike. Without it, the ship faces where it is going and passes the point without stopping.

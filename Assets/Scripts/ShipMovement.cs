@@ -44,6 +44,11 @@ public class ShipMovement : MonoBehaviour
         body = GetComponent<Rigidbody>();
     }
 
+    void OnEnable()
+    {
+        currentTurn = 0;
+    }
+
     void FixedUpdate()
     {
         float speed = Vector3.Dot(body.linearVelocity, transform.forward);

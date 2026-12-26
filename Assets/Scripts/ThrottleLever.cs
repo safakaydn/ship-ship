@@ -57,9 +57,11 @@ public class ThrottleLever : MonoBehaviour, IPointerDownHandler, IDragHandler, I
             held = false;
     }
 
+    // Hidden while docked, so it is back at stop when the ship leaves.
     void OnDisable()
     {
         held = false;
+        MoveHandle(stopPosition);
     }
 
     void Follow(PointerEventData finger)
