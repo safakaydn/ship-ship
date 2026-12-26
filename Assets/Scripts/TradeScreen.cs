@@ -26,7 +26,7 @@ public class TradeScreen : MonoBehaviour
         foreach (IslandMarket.Offer offer in market.Offers)
         {
             TradeRow row = Instantiate(rowPrefab, rowList);
-            row.Show(offer, cargo.AmountOf(offer.Item));
+            row.Show(offer, cargo);
         }
 
         panel.SetActive(true);

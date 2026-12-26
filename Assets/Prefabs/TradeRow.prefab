@@ -531,6 +531,8 @@ MonoBehaviour:
   nameText: {fileID: 4507567036082497893}
   priceText: {fileID: 7576926202991622276}
   amountText: {fileID: 3906503906452043336}
+  buyButton: {fileID: 5848020210821862854}
+  sellButton: {fileID: 6407529842812202678}
 --- !u!1 &3449322723870139212
 GameObject:
   m_ObjectHideFlags: 0
@@ -973,6 +975,7 @@ GameObject:
   - component: {fileID: 1525787831610846804}
   - component: {fileID: 2257154713014200245}
   - component: {fileID: 6407529842812202678}
+  - component: {fileID: 5676663919738025992}
   m_Layer: 5
   m_Name: SellButton
   m_TagString: Untagged
@@ -1065,7 +1068,7 @@ MonoBehaviour:
     m_HighlightedColor: {r: 0.9607843, g: 0.9607843, b: 0.9607843, a: 1}
     m_PressedColor: {r: 0.78431374, g: 0.78431374, b: 0.78431374, a: 1}
     m_SelectedColor: {r: 0.9607843, g: 0.9607843, b: 0.9607843, a: 1}
-    m_DisabledColor: {r: 0.72, g: 0.72, b: 0.72, a: 0.55}
+    m_DisabledColor: {r: 1, g: 1, b: 1, a: 1}
     m_ColorMultiplier: 1
     m_FadeDuration: 0.1
   m_SpriteState:
@@ -1079,11 +1082,23 @@ MonoBehaviour:
     m_PressedTrigger: Pressed
     m_SelectedTrigger: Selected
     m_DisabledTrigger: Disabled
-  m_Interactable: 0
+  m_Interactable: 1
   m_TargetGraphic: {fileID: 6105112334054546456}
   m_OnClick:
     m_PersistentCalls:
       m_Calls: []
+--- !u!225 &5676663919738025992
+CanvasGroup:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5732181953486470151}
+  m_Enabled: 1
+  m_Alpha: 1
+  m_Interactable: 1
+  m_BlocksRaycasts: 1
+  m_IgnoreParentGroups: 0
 --- !u!1 &6546857598241039715
 GameObject:
   m_ObjectHideFlags: 0
@@ -1311,6 +1326,7 @@ GameObject:
   - component: {fileID: 4596987089519540025}
   - component: {fileID: 3606098039820338915}
   - component: {fileID: 5848020210821862854}
+  - component: {fileID: 7305009032643302755}
   m_Layer: 5
   m_Name: BuyButton
   m_TagString: Untagged
@@ -1403,7 +1419,7 @@ MonoBehaviour:
     m_HighlightedColor: {r: 0.9607843, g: 0.9607843, b: 0.9607843, a: 1}
     m_PressedColor: {r: 0.78431374, g: 0.78431374, b: 0.78431374, a: 1}
     m_SelectedColor: {r: 0.9607843, g: 0.9607843, b: 0.9607843, a: 1}
-    m_DisabledColor: {r: 0.72, g: 0.72, b: 0.72, a: 0.55}
+    m_DisabledColor: {r: 1, g: 1, b: 1, a: 1}
     m_ColorMultiplier: 1
     m_FadeDuration: 0.1
   m_SpriteState:
@@ -1417,8 +1433,20 @@ MonoBehaviour:
     m_PressedTrigger: Pressed
     m_SelectedTrigger: Selected
     m_DisabledTrigger: Disabled
-  m_Interactable: 0
+  m_Interactable: 1
   m_TargetGraphic: {fileID: 7484679978618577196}
   m_OnClick:
     m_PersistentCalls:
       m_Calls: []
+--- !u!225 &7305009032643302755
+CanvasGroup:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7964609478881965776}
+  m_Enabled: 1
+  m_Alpha: 1
+  m_Interactable: 1
+  m_BlocksRaycasts: 1
+  m_IgnoreParentGroups: 0

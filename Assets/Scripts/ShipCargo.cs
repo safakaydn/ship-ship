@@ -1,3 +1,4 @@
+using System;
 using System.Collections.Generic;
 using UnityEngine;
 
@@ -10,6 +11,9 @@ public class ShipCargo : MonoBehaviour
     [SerializeField, Min(1)] int space = 10;
 
     readonly Dictionary<Item, int> amounts = new();
+
+    // Called after every trade.
+    public event Action Changed;
 
     public int Gold { get; private set; }
     public int Space => space;
@@ -28,6 +32,36 @@ public class ShipCargo : MonoBehaviour
     public int AmountOf(Item item)
     {
         return amounts.GetValueOrDefault(item);
+    }
+
+    public bool CanBuy(int price)
+    {
+        return Gold >= price && UsedSpace < space;
+    }
+
+    public bool CanSell(Item item)
+    {
+        return AmountOf(item) > 0;
+    }
+
+    public void Buy(Item item, int price)
+    {
+        if (!CanBuy(price))
+            return;
+
+        Gold -= price;
+        amounts[item] = AmountOf(item) + 1;
+        Changed?.Invoke();
+    }
+
+    public void Sell(Item item, int price)
+    {
+        if (!CanSell(item))
+            return;
+
+        Gold += price;
+        amounts[item]--;
+        Changed?.Invoke();
     }
 
     void Awake()
